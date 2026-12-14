@@ -1,0 +1,150 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 5px;
+}
+
+.table {
+    width: 313px;
+    height: 310px;
+    border: 1px solid black;
+    position: relative;
+    background: lightyellow;
+}
+
+.top, .bottom {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 39px;
+    background: turquoise;
+    border: 1px solid black;
+}
+
+.top {
+    top: 0;
+}
+
+.bottom {
+    bottom: 0;
+}
+
+.left, .right {
+    position: absolute;
+    top: 39px;
+    height: 232px;
+    width: 39px;
+    background: lightyellow;
+    border: 1px solid black;
+}
+
+.left {
+    left: 0;
+}
+
+.right {
+    right: 0;
+}
+
+.inner-top, .inner-bottom {
+    position: absolute;
+    left: 39px;
+    width: 234px;
+    height: 39px;
+    background: turquoise;
+    border: 1px solid black;
+}
+
+.inner-top {
+    top: 39px;
+}
+
+.inner-bottom {
+    bottom: 39px;
+}
+
+.inner-left, .inner-right {
+    position: absolute;
+    top: 78px;
+    height: 155px;
+    width: 39px;
+    background: lightyellow;
+    border: 1px solid black;
+}
+
+.inner-left {
+    left: 39px;
+}
+
+.inner-right {
+    right: 39px;
+}
+
+.center-top, .center-bottom {
+    position: absolute;
+    left: 78px;
+    width: 156px;
+    height: 39px;
+    background: turquoise;
+    border: 1px solid black;
+}
+
+.center-top {
+    top: 78px;
+}
+
+.center-bottom {
+    bottom: 78px;
+}
+
+.center-left, .center-right {
+    position: absolute;
+    top: 117px;
+    height: 77px;
+    width: 39px;
+    background: lightyellow;
+    border: 1px solid black;
+}
+
+.center-left {
+    left: 78px;
+}
+
+.center-right {
+    right: 78px;
+}
+
+.red, .blue, .green, .yellow {
+    position: absolute;
+    width: 39px;
+    height: 39px;
+    border: 1px solid black;
+}
+
+.red {
+    top: 117px;
+    left: 117px;
+    background: red;
+}
+
+.blue {
+    top: 117px;
+    left: 156px;
+    background: blue;
+}
+
+.green {
+    top: 156px;
+    left: 117px;
+    background: lime;
+}
+
+.yellow {
+    top: 156px;
+    left: 156px;
+    background: yellow;
+}

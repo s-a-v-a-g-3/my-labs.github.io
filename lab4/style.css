@@ -1,0 +1,74 @@
+body {
+    font-family: "Times New Roman", serif;
+    font-size: 14px;
+    width: 430px;
+    margin: 10px;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+form {
+    width: 100%;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 7px;
+}
+
+label {
+    width: 154px;
+    text-align: right;
+    margin-right: 3px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 95px;
+    height: 18px;
+}
+
+.address {
+    width: 185px !important;
+}
+
+.quantity {
+    width: 35px;
+    height: 20px;
+}
+
+select {
+    height: 22px;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin: 0 3px;
+}
+
+.delivery {
+    white-space: nowrap;
+}
+
+textarea {
+    width: 235px;
+    height: 53px;
+    resize: both;
+}
+
+.buttons {
+    margin-left: 107px;
+    margin-top: 8px;
+}
+
+button {
+    padding: 4px 8px;
+    font-family: inherit;
+    font-size: 13px;
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Пример формы регистрации сайта</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<form>
+
+    <h1>Пример формы регистрации сайта</h1>
+
+    <label for="login">Логин:</label>
+    <input type="text" id="login">
+
+    <label for="password">Пароль:</label>
+    <input type="password" id="password">
+
+    <label for="url">URL-адрес сайта:</label>
+    <input type="text" id="url" value="http://">
+
+    <label for="name">Название сайта:</label>
+    <input type="text" id="name">
+
+    <label for="description">Описание сайта:</label>
+    <textarea id="description"></textarea>
+
+    <label for="theme">Тема сайта:</label>
+    <select id="theme">
+        <option>Тема не выбрана</option>
+        <option>Новости</option>
+        <option>Игры</option>
+        <option>Образование</option>
+    </select>
+
+    <label for="banner">Баннер 88x31:</label>
+    <input type="file" id="banner">
+
+    <div class="buttons">
+        <button type="reset">Очистить</button>
+        <button type="submit">Отправить</button>
+    </div>
+
+</form>
+
+</body>
+</html>

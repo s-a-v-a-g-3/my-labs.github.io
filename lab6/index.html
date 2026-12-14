@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Таблицы в HTML</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background-color: white;
+        }
+
+        h1 {
+            color: blue;
+            text-align: center;
+            font-size: 26px;
+            letter-spacing: 3px;
+        }
+
+        .turquoise {
+            background-color: turquoise;
+        }
+
+        .yellow {
+            background-color: yellow;
+        }
+
+        .gray {
+            background-color: #cccccc;
+        }
+
+        .purple {
+            color: purple;
+        }
+
+        #math-title {
+            color: blue;
+            text-align: center;
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Таблицы в HTML</h1>
+
+    <p class="intro">
+       <span class="turquoise">
+            Одним из наиболее мощных и широко применяемых в
+            <b>HTML</b> средств являются
+            <b><i>таблицы.</i></b>
+        </span>
+    </p>
+
+    <p class="explanation">
+       <span class="yellow">
+           <u>Понятие табличного представления данных не нуждается
+           в дополнительном пояснении.</u>
+      </span>
+      <span class="gray">
+          В HTML таблицы используются не только традиционно,
+          как метод представления данных, но и как средство
+           форматирования Web-страниц.
+       </span>
+    </p>
+
+    <h2 class="purple">
+        Создание простейших HTML-таблиц
+    </h2>
+
+    <p class="description">
+        <span class="pink"><b><i>Описание</i></b></span>
+        <i><u>таблиц</u></i>
+        <u>должно</u> располагаться внутри раздела документа
+        &lt;BODY&gt;.
+    </p>
+
+    <p class="table-info">
+        Каждая <a href="#">таблица</a>
+        должна <span class="big-word">начинаться</span>
+        тегом &lt;TABLE&gt; и завершаться тегом &lt;/TABLE&gt;.
+    </p>
+
+    <p class="row-info">
+        <span class="gray">
+            <b><i><span style="color: blue;">Каждая</span></i></b>
+            строка начинается тегом &lt;TR&gt; (Table Row) и завершается тегом &lt;/TR&gt;. 
+            <b><i><span style="color: red;">Отдельная</span></i></b>
+            ячейка в строке обрамляется парой тегов &lt;TD&gt;
+            и &lt;/TD&gt; (Table Data) или &lt;TH&gt; и
+            &lt;/TH&gt; (Table Header).
+        </span>
+    </p>
+
+    <p class="table-number">Таблица 1</p>
+
+    <h3 id="math-title">
+        <s>Математические выражения</s>
+    </h3>
+
+    <table>
+        <tr>
+            <th class="field1">Поле 1</th>
+            <th class="field2">Поле 2</th>
+            <th class="field3">Поле 3</th>
+            <th class="field4"><u>Поле 4</u></th>
+            <th class="field5">Поле 5</th>
+        </tr>
+
+        <tr>
+            <td><b>(a+b)<sup>2</sup></b></td>
+            <td>a<sup>2</sup>-b<sup>2</sup></td>
+            <td><b>(a-b)<sup>3</sup></b></td>
+            <td>A<sub>1</sub>+A<sub>2</sub>+...A<sub>n</sub></td>
+            <td>y=x<sup>2</sup></td>
+        </tr>
+    </table>
+
+</body>
+</html>

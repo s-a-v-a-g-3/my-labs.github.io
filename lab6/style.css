@@ -1,0 +1,140 @@
+body {
+    width: 490px;
+    margin: 25px auto;
+    padding: 0;
+    background-color: white;
+    color: black;
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+}
+
+.intro {
+    text-indent: 30px;
+    text-align: left;
+    line-height: 21px;
+    margin: 10px 0 12px 0;
+}
+
+.explanation {
+    text-align: right;
+    line-height: 17px;
+    margin: 12px 0;
+}
+
+h2 {
+    color: purple;
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.description {
+    margin: 12px 0 14px 0;
+    line-height: 20px;
+}
+
+.pink {
+    background-color: #ff00aa;
+}
+
+.table-info {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 19px;
+    margin: 15px 0;
+}
+
+.table-info a {
+    color: blue;
+    font-weight: bold;
+}
+
+.big-word {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.row-info {
+    text-align: center;
+    line-height: 18px;
+    margin: 15px 0;
+}
+
+.gray {
+    background-color: #cccccc;
+}
+
+.table-number {
+    text-align: right;
+    font-weight: bold;
+    margin: 12px 5px;
+}
+
+table {
+    width: 100%;
+    border: 2px solid #777;
+    border-spacing: 2px;
+    border-collapse: separate;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+th, td {
+    border: 1px solid #777;
+    padding: 1px 3px;
+    height: 15px;
+}
+
+.field1 {
+    background-color: white;
+    font-style: italic;
+    text-align: left;
+}
+
+.field2 {
+    background-color: black;
+    color: white;
+}
+
+.field3 {
+    background-color: turquoise;
+    color: blue;
+    text-align: right;
+}
+
+.field4 {
+    background-color: #f080b0;
+    font-style: italic;
+    font-weight: bold;
+    text-align: left;
+}
+
+.field5 {
+    background-color: yellow;
+    letter-spacing: 3px;
+}
+
+td:nth-child(1) {
+    text-align: left;
+}
+
+td:nth-child(3) {
+    text-align: right;
+}
+
+td:nth-child(4) {
+    text-align: left;
+}
+
+td:nth-child(1),
+td:nth-child(3),
+td:nth-child(5) {
+    color: blue;
+}
+
+td:nth-child(2),
+td:nth-child(4),
+td:nth-child(5) {
+    font-weight: bold;
+}
